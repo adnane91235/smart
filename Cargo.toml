@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "programs/prediction-market"
+]
+
+[patch.crates-io]
+# Pin solana zk token sdk to a specific git tag to avoid crates.io resolution mismatches.
+# Using the git source ensures the patch points to a different source than crates.io.
+solana-zk-token-sdk = { git = "ssh://git@github.com/solana-labs/solana-zk-token-sdk", tag = "v1.18.26" }
+# If spl-token-2022 also needs pinning to a git source, uncomment and adjust the line below
+# spl-token-2022 = { git = "https://github.com/solana-labs/spl-token-2022", tag = "v0.5.0" }

@@ -1,0 +1,7 @@
+[provider]
+cluster = "mainnet"
+wallet = "~/.config/solana/id.json"
+
+[registry]
+url = "https://raw.githubusercontent.com/project-serum/anchor/master/registry.json"
+# Add program registry entries here
